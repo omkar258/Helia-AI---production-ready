@@ -35,7 +35,7 @@ class Settings(BaseSettings):
     # --- LLM Provider ---
     LLM_PROVIDER: str = "groq"  # "groq" or "ollama"
     GROQ_API_KEY: str = ""
-    GROQ_MODEL: str = "llama-3.1-8b-instant"
+    GROQ_MODEL: str = "openai/gpt-oss-20b"
 
     # --- Ollama (fallback / local) ---
     OLLAMA_BASE_URL: str = "http://localhost:11434"
