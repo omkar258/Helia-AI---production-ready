@@ -30,7 +30,7 @@ services:
       - key: GROQ_API_KEY
         sync: false  # Set manually in Render dashboard
       - key: GROQ_MODEL
-        value: llama-3.1-8b-instant
+        value: openai/gpt-oss-20b
       - key: FRONTEND_URL
         sync: false  # Set to your Vercel URL
       - key: CORS_ORIGINS_STR
