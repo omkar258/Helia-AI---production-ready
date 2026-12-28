@@ -20,10 +20,10 @@ CRISIS_PATTERNS = [
 ]
 
 CRISIS_RESOURCES = [
-    "National Suicide Prevention Lifeline: Call or text 988",
-    "Crisis Text Line: Text HOME to 741741",
-    "SAMHSA National Helpline: 1-800-662-4357",
-    "Emergency: Call 911",
+    "Emergency (India): Call 112",
+    "Tele-MANAS (24/7): 14416 or 1800-891-4416",
+    "Vandrevala Foundation (24/7, call or WhatsApp): +91 9999 666 555",
+    "iCALL, TISS (Mon-Sat, daytime): 9152987821",
 ]
 
 CRISIS_RESPONSE = (

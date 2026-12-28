@@ -32,10 +32,10 @@ Guidelines:
 """
 
 CRISIS_RESOURCES = [
-    "National Suicide Prevention Lifeline: 988 (call or text)",
-    "Crisis Text Line: Text HOME to 741741",
-    "International Association for Suicide Prevention: https://www.iasp.info/resources/Crisis_Centres/",
-    "SAMHSA National Helpline: 1-800-662-4357",
+    "Emergency (India): Call 112",
+    "Tele-MANAS (24/7): 14416 or 1800-891-4416",
+    "Vandrevala Foundation (24/7, call or WhatsApp): +91 9999 666 555",
+    "iCALL, TISS (Mon-Sat, daytime): 9152987821",
 ]
 
 
